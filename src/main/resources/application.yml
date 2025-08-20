@@ -1,0 +1,21 @@
+spring:
+ datasource:
+  url: jdbc:postgresql://localhost:5432/vinculacionDBpruebasV1
+  username: postgres
+  password: stalin
+  driver-class-name: org.postgresql.Driver
+
+ jpa:
+  hibernate:
+   ddl-auto: none
+  show-sql: true
+  properties:
+   hibernate:
+    dialect: org.hibernate.dialect.PostgreSQLDialect
+
+app:
+ jwtSecret: QXp1cmVMb2JzVGVjaFRlYW1BenVyZUxvYnNUZWNodGVhbUF6dXJlTG9ic1RlY2hUZWFt
+ jwtExpirationMs: 86400000
+
+server:
+ port: 8081
